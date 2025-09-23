@@ -1,63 +1,57 @@
-
 🚢 Copa Cruises Revenue Optimization
-📌 Problem Statement
 
-Copa Cruises wanted to maximize revenue from event bookings by identifying the optimal pricing strategy. The challenge was to account for customer demand sensitivity, event types, locations, and booking timelines while ensuring profitability and competitiveness.
+📌 Project Overview
 
-🎯 Objectives
+This project applies revenue management and pricing analytics to optimize Copa Cruises’ pricing strategy. Using Excel, quantitative analysis, and regression modeling, I identified the optimal price points and segmentation strategies that could significantly increase annual revenue.
 
-Determine the single optimal price point that maximizes expected revenue.
+🎯 Business Problem
 
-Explore segmentation strategies (event type, location, booking window).
+1. Copa Cruises currently applies uniform pricing across events, locations, and booking windows. This one-size-fits-all approach leaves potential revenue untapped. The goal of this project was to:
 
-Quantify potential revenue uplift from segmentation vs. flat pricing.
+2. Maximize expected revenue per event
+   
+3. Identify demand patterns across event type, location, and booking lead time
 
-Provide actionable recommendations for pricing managers.
+4. Recommend an actionable, data-driven pricing strategy
 
-🛠️ Tools & Techniques
+🔑 Key Contributions
 
-Excel – demand modeling, regression analysis, segmentation analysis
+1. Demand Modeling: Built a logit regression model in Excel to estimate demand probability as a function of price.
 
-Quantitative Analysis – elasticity modeling, expected revenue calculations
+2. Price Optimization: Determined the optimal uniform price per customer ($101.99), yielding an expected revenue of $25.6M, compared to $16.9M actual revenue in 2017.
 
-Pricing Strategy – segmentation by type, location, booking window
+3. Segmentation Analysis: Created 3 segmentation strategies (by event type, location, booking window) to capture heterogeneous demand and refine pricing.
 
-📊 Methodology
+4. Revenue Impact: Found that segmentation by booking date was the most effective, boosting responsiveness to customer behavior and maximizing profitability.
 
-Single Price Model
+📊 Results
 
-Built demand function to estimate revenue at different price points.
+1. +34% potential revenue increase (~$8M annually) using optimized pricing.
 
-Identified $101.99 as the price maximizing expected revenue per person.
+2. Segmentation models uncovered price sensitivity differences across weddings, business events, and private bookings.
 
-Segmentation Strategy
+3. Booking window segmentation allowed dynamic pricing (early vs. late booking) that better matched consumer behavior.
 
-Divided data by event type (wedding, business, private), location (10 segments), and booking lead time (5 ranges).
+🛠️ Tech & Tools
 
-Modeled optimal prices and expected revenues per segment.
+Excel (data cleaning, regression modeling, scenario analysis)
 
-Scenario Analysis
+1. Quantitative Analysis (logit regression, expected revenue maximization)
 
-Compared segmentation-based strategies vs. single price strategy.
+2. Business Analytics (pricing strategy, segmentation, forecasting)
 
-Evaluated revenue uplift and responsiveness to consumer behavior.
+📈 Output
 
-📈 Results
+1. Optimal Price per Person → $101.99
 
-Single Price Optimization → Optimal price = $101.99 per person
+2. Expected Revenue Increase → $8M annually
 
-Expected annual revenue = $25.7M vs. actual $16.9M → +34% uplift (~$8M)
+3. Best Segmentation → Booking date window (early vs. late bookings)
 
-Segmentation Strategy
+🚀 Key Takeaways
 
-Booking date segmentation yielded the best responsiveness
+Even simple regression models in Excel can deliver significant business impact.
 
-Revenue gains by aligning prices with booking behavior (early vs. late booking).
+Dynamic pricing based on segmentation outperforms uniform strategies.
 
-✅ Business Impact
-
-Showed that segmentation-based pricing is superior to flat pricing.
-
-Enabled tailored strategies across event types and booking lead times.
-
-Provided data-driven insights for revenue managers to maximize profitability.
+Analytical pricing frameworks are directly applicable to travel, hospitality, and retail industries.
