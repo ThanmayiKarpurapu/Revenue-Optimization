@@ -14,6 +14,9 @@ This project applies revenue management and pricing analytics to optimize Copa C
 
 4. Recommend an actionable, data-driven pricing strategy
 
+<img width="548" height="467" alt="image" src="https://github.com/user-attachments/assets/ace2b5ca-e47d-4c41-890c-1117c700b0f1" />
+
+
 🔑 Key Contributions
 
 1. Demand Modeling: Built a logit regression model in Excel to estimate demand probability as a function of price.
