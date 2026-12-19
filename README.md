@@ -1,4 +1,4 @@
-🚢 Copa Cruises Revenue Optimization
+🚢 Copa Cruises Revenue Optimization Case Study
 
 📌 Project Overview
 
